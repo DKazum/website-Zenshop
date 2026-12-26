@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" width="1200" height="460">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F2137"/>
+      <stop offset="55%" stop-color="#172554"/>
+      <stop offset="100%" stop-color="#0891B2"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="460" fill="url(#bg2)"/>
+  <circle cx="960" cy="230" r="225" fill="#38BDF8" fill-opacity="0.12"/>
+
+  <!-- Stylized PC Tower & Compatibility Checks -->
+  <g transform="translate(760, 72)">
+    <rect x="40" y="10" width="250" height="300" rx="18" fill="#0B192C" stroke="#38BDF8" stroke-width="3"/>
+    <rect x="62" y="34" width="130" height="120" rx="10" fill="#132B47" stroke="#0891B2" stroke-width="2"/>
+    <circle cx="127" cy="94" r="36" fill="#0891B2" fill-opacity="0.3" stroke="#22D3EE" stroke-width="3"/>
+    <text x="127" y="100" text-anchor="middle" font-family="Be Vietnam Pro, Inter, sans-serif" font-size="16" font-weight="800" fill="#67E8F9">CPU</text>
+    <rect x="208" y="34" width="60" height="120" rx="8" fill="#132B47" stroke="#22D3EE" stroke-width="2"/>
+    <text x="238" y="100" text-anchor="middle" font-family="Be Vietnam Pro, Inter, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">DDR5</text>
+    <rect x="62" y="172" width="206" height="58" rx="10" fill="#0E7490"/>
+    <text x="165" y="207" text-anchor="middle" font-family="Be Vietnam Pro, Inter, sans-serif" font-size="18" font-weight="800" fill="#FFFFFF">GEFORCE RTX GPU</text>
+    <rect x="62" y="244" width="206" height="44" rx="8" fill="#1E293B" stroke="#64748B" stroke-width="1.5"/>
+    <text x="165" y="271" text-anchor="middle" font-family="Be Vietnam Pro, Inter, sans-serif" font-size="14" font-weight="700" fill="#38BDF8">PSU ≥ 1.2 × TỔNG TDP</text>
+  </g>
+
+  <rect x="64" y="64" width="255" height="34" rx="17" fill="#22D3EE" fill-opacity="0.2" stroke="#67E8F9" stroke-width="1.5"/>
+  <text x="191" y="86" text-anchor="middle" font-family="Be Vietnam Pro, Inter, sans-serif" font-size="13" font-weight="700" fill="#A5F3FC">KIẾN THỨC BUILD PC 2026</text>
+
+  <text x="64" y="152" font-family="Be Vietnam Pro, Inter, sans-serif" font-size="40" font-weight="800" fill="#FFFFFF">Bí Quyết Build PC Gaming</text>
+  <text x="64" y="202" font-family="Be Vietnam Pro, Inter, sans-serif" font-size="38" font-weight="800" fill="#67E8F9">Tối Ưu Hiệu Năng &amp; Nguồn</text>
+
+  <text x="64" y="252" font-family="Be Vietnam Pro, Inter, sans-serif" font-size="18" font-weight="500" fill="#E2E8F0">Cách phối ghép Socket, RAM DDR5 và tính công suất PSU an toàn 120%</text>
+
+  <rect x="64" y="296" width="260" height="52" rx="12" fill="#22D3EE"/>
+  <text x="194" y="328" text-anchor="middle" font-family="Be Vietnam Pro, Inter, sans-serif" font-size="17" font-weight="800" fill="#0F2137">ĐỌC HƯỚNG DẪN NGAY →</text>
+
+  <text x="348" y="328" font-family="Be Vietnam Pro, Inter, sans-serif" font-size="15" font-weight="700" fill="#BAE6FD">Ưu đãi mã ZENPC500 giảm 500.000đ</text>
+</svg>

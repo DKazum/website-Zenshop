@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" width="1200" height="460">
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#091525"/>
+      <stop offset="50%" stop-color="#0F2137"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="460" fill="url(#bg3)"/>
+
+  <!-- Dual CPU Chips Graphic -->
+  <g transform="translate(725, 115)">
+    <rect x="0" y="15" width="175" height="175" rx="18" fill="#0C4A6E" stroke="#38BDF8" stroke-width="3"/>
+    <rect x="24" y="39" width="127" height="127" rx="10" fill="#082F49"/>
+    <text x="87" y="96" text-anchor="middle" font-family="Be Vietnam Pro, Inter, sans-serif" font-size="22" font-weight="800" fill="#38BDF8">INTEL</text>
+    <text x="87" y="124" text-anchor="middle" font-family="Be Vietnam Pro, Inter, sans-serif" font-size="16" font-weight="700" fill="#E0F2FE">i5-13400F</text>
+    <text x="87" y="148" text-anchor="middle" font-family="Be Vietnam Pro, Inter, sans-serif" font-size="12" font-weight="600" fill="#7DD3FC">LGA1700</text>
+
+    <circle cx="205" cy="102" r="24" fill="#0891B2"/>
+    <text x="205" y="108" text-anchor="middle" font-family="Be Vietnam Pro, Inter, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">VS</text>
+
+    <rect x="235" y="15" width="175" height="175" rx="18" fill="#3B1D14" stroke="#FB923C" stroke-width="3"/>
+    <rect x="259" y="39" width="127" height="127" rx="10" fill="#27130D"/>
+    <text x="322" y="96" text-anchor="middle" font-family="Be Vietnam Pro, Inter, sans-serif" font-size="22" font-weight="800" fill="#FB923C">RYZEN</text>
+    <text x="322" y="124" text-anchor="middle" font-family="Be Vietnam Pro, Inter, sans-serif" font-size="16" font-weight="700" fill="#FFEDD5">5 7600</text>
+    <text x="322" y="148" text-anchor="middle" font-family="Be Vietnam Pro, Inter, sans-serif" font-size="12" font-weight="600" fill="#FDBA74">SOCKET AM5</text>
+  </g>
+
+  <rect x="64" y="64" width="245" height="34" rx="17" fill="#0891B2" fill-opacity="0.25" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="186" y="86" text-anchor="middle" font-family="Be Vietnam Pro, Inter, sans-serif" font-size="13" font-weight="700" fill="#7DD3FC">SO SÁNH HIỆU NĂNG CPU</text>
+
+  <text x="64" y="152" font-family="Be Vietnam Pro, Inter, sans-serif" font-size="39" font-weight="800" fill="#FFFFFF">Core i5-13400F vs Ryzen 5 7600</text>
+  <text x="64" y="202" font-family="Be Vietnam Pro, Inter, sans-serif" font-size="37" font-weight="800" fill="#38BDF8">Chọn LGA1700 Hay AM5?</text>
+
+  <text x="64" y="252" font-family="Be Vietnam Pro, Inter, sans-serif" font-size="18" font-weight="500" fill="#CBD5E1">Đánh giá FPS thực tế, nhiệt độ TDP 65W và lộ trình nâng cấp Mainboard</text>
+
+  <rect x="64" y="296" width="255" height="52" rx="12" fill="#0891B2"/>
+  <text x="191" y="328" text-anchor="middle" font-family="Be Vietnam Pro, Inter, sans-serif" font-size="17" font-weight="800" fill="#FFFFFF">XEM SO SÁNH CHI TIẾT →</text>
+</svg>

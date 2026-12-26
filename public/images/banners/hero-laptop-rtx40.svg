@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" width="1200" height="460">
+  <defs>
+    <linearGradient id="bg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B192C"/>
+      <stop offset="55%" stop-color="#0F2137"/>
+      <stop offset="100%" stop-color="#0E4A67"/>
+    </linearGradient>
+    <linearGradient id="accent1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0891B2"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="460" fill="url(#bg1)"/>
+  <circle cx="980" cy="230" r="240" fill="#0891B2" fill-opacity="0.14"/>
+  <circle cx="980" cy="230" r="170" fill="#22D3EE" fill-opacity="0.10"/>
+
+  <!-- Stylized Gaming Laptop Illustration -->
+  <g transform="translate(735, 95)">
+    <rect x="45" y="10" width="290" height="185" rx="14" fill="#132B47" stroke="#22D3EE" stroke-width="3"/>
+    <rect x="60" y="25" width="260" height="152" rx="8" fill="#091525"/>
+    <polygon points="80,155 170,65 235,125 275,85 305,155" fill="#0891B2" fill-opacity="0.45"/>
+    <text x="190" y="102" text-anchor="middle" font-family="Be Vietnam Pro, Inter, sans-serif" font-size="26" font-weight="800" fill="#22D3EE">RTX 40 SERIES</text>
+    <text x="190" y="132" text-anchor="middle" font-family="Be Vietnam Pro, Inter, sans-serif" font-size="14" font-weight="600" fill="#CBD5E1">144Hz • DDR5 • DLSS 3</text>
+    <polygon points="15,198 365,198 395,224 -15,224" fill="#1E3A5F" stroke="#38BDF8" stroke-width="2"/>
+    <rect x="145" y="204" width="90" height="8" rx="4" fill="#22D3EE"/>
+  </g>
+
+  <!-- Left Content -->
+  <rect x="64" y="64" width="235" height="34" rx="17" fill="#0891B2" fill-opacity="0.28" stroke="#22D3EE" stroke-width="1.5"/>
+  <text x="181" y="86" text-anchor="middle" font-family="Be Vietnam Pro, Inter, sans-serif" font-size="13" font-weight="700" fill="#67E8F9">CẨM NANG &amp; ƯU ĐÃI LAPTOP</text>
+
+  <text x="64" y="152" font-family="Be Vietnam Pro, Inter, sans-serif" font-size="40" font-weight="800" fill="#FFFFFF">Chọn Laptop Gaming RTX 40</text>
+  <text x="64" y="202" font-family="Be Vietnam Pro, Inter, sans-serif" font-size="38" font-weight="800" fill="#22D3EE">Chuẩn Đồ Họa &amp; Kỹ Thuật</text>
+
+  <text x="64" y="252" font-family="Be Vietnam Pro, Inter, sans-serif" font-size="18" font-weight="500" fill="#CBD5E1">So sánh chi tiết RTX 4050 vs RTX 4060 • Tặng mã LAPTOP8 giảm 800.000đ</text>
+
+  <rect x="64" y="296" width="248" height="52" rx="12" fill="url(#accent1)"/>
+  <text x="188" y="328" text-anchor="middle" font-family="Be Vietnam Pro, Inter, sans-serif" font-size="17" font-weight="800" fill="#0B192C">XEM BÀI PHÂN TÍCH →</text>
+
+  <text x="336" y="328" font-family="Be Vietnam Pro, Inter, sans-serif" font-size="15" font-weight="700" fill="#94A3B8">ASUS TUF • Lenovo LOQ • Acer Nitro • MSI</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" width="1200" height="460">
+  <defs>
+    <linearGradient id="bg4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B192C"/>
+      <stop offset="50%" stop-color="#132B47"/>
+      <stop offset="100%" stop-color="#0E7490"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="460" fill="url(#bg4)"/>
+  <circle cx="965" cy="225" r="210" fill="#22D3EE" fill-opacity="0.11"/>
+
+  <!-- NVMe SSD & DDR5 Module Illustration -->
+  <g transform="translate(730, 110)">
+    <!-- NVMe M.2 Stick -->
+    <rect x="10" y="20" width="380" height="92" rx="12" fill="#091525" stroke="#22D3EE" stroke-width="2.5"/>
+    <rect x="34" y="38" width="84" height="56" rx="6" fill="#1E293B" stroke="#38BDF8" stroke-width="1.5"/>
+    <text x="76" y="71" text-anchor="middle" font-family="Be Vietnam Pro, Inter, sans-serif" font-size="14" font-weight="800" fill="#22D3EE">PCIe 4.0</text>
+    <text x="245" y="62" text-anchor="middle" font-family="Be Vietnam Pro, Inter, sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">NVMe 5000 MB/s</text>
+    <text x="245" y="87" text-anchor="middle" font-family="Be Vietnam Pro, Inter, sans-serif" font-size="13" font-weight="600" fill="#7DD3FC">SAMSUNG 990 EVO 1TB</text>
+
+    <!-- DDR5 RAM Stick -->
+    <rect x="10" y="138" width="380" height="88" rx="12" fill="#0F2137" stroke="#67E8F9" stroke-width="2.5"/>
+    <rect x="18" y="144" width="364" height="10" rx="5" fill="#22D3EE"/>
+    <text x="200" y="188" text-anchor="middle" font-family="Be Vietnam Pro, Inter, sans-serif" font-size="21" font-weight="800" fill="#67E8F9">RAM DDR5 5600MHz RGB</text>
+    <text x="200" y="211" text-anchor="middle" font-family="Be Vietnam Pro, Inter, sans-serif" font-size="12" font-weight="600" fill="#CBD5E1">TỐI ƯU RENDER 3D • AI • ĐA NHIỆM</text>
+  </g>
+
+  <rect x="64" y="64" width="250" height="34" rx="17" fill="#0891B2" fill-opacity="0.3" stroke="#67E8F9" stroke-width="1.5"/>
+  <text x="189" y="86" text-anchor="middle" font-family="Be Vietnam Pro, Inter, sans-serif" font-size="13" font-weight="700" fill="#A5F3FC">GIẢI PHÁP NÂNG CẤP TỐC ĐỘ</text>
+
+  <text x="64" y="152" font-family="Be Vietnam Pro, Inter, sans-serif" font-size="39" font-weight="800" fill="#FFFFFF">Tăng Tốc Đồ Họa &amp; Tác Vụ AI</text>
+  <text x="64" y="202" font-family="Be Vietnam Pro, Inter, sans-serif" font-size="37" font-weight="800" fill="#22D3EE">Với SSD Gen4 &amp; RAM DDR5</text>
+
+  <text x="64" y="252" font-family="Be Vietnam Pro, Inter, sans-serif" font-size="18" font-weight="500" fill="#E2E8F0">Khi nào cần lên 32GB DDR5 &amp; SSD 5000MB/s? Nhập ZENNEW10 giảm 10%</text>
+
+  <rect x="64" y="296" width="252" height="52" rx="12" fill="#22D3EE"/>
+  <text x="190" y="328" text-anchor="middle" font-family="Be Vietnam Pro, Inter, sans-serif" font-size="17" font-weight="800" fill="#0B192C">KHÁM PHÁ BÀI VIẾT →</text>
+</svg>
